@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Nstya Digital Solutions | Travel, Visa, Business & Digital Services</title>
+  <link rel="icon" type="image/png" href="genfavicon-64.png">
+  <meta name="description" content="Govt. of India MSME registered agency for Travel, Visa & Attestation, Business Registrations, and Digital Services. 100% genuine & trackable process.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+    :root {
+      --navy: #0a2b4e;
+      --navy-dark: #051c34;
+      --navy-light: #1e3a5f;
+      --bg-light: #ffffff;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --card-shadow: 0 4px 24px -8px rgba(10, 43, 78, 0.12);
+      --accent-green: #25D366;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap');
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    section { padding: 90px 0; }
+
+    /* ================= HEADER / TOPBAR ================= */
+    .topbar {
+      background: var(--navy-dark);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+    }
+    .topbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+    }
+    .topbar-left, .topbar-right { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .topbar a { color: #cbd5e1; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; transition: color 0.2s; }
+    .topbar a:hover { color: #ffffff; }
+    .topbar i { font-size: 0.8rem; color: #7dd3fc; }
+    .topbar .badge-reg {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(125, 211, 252, 0.12);
+      border: 1px solid rgba(125, 211, 252, 0.3);
+      color: #7dd3fc;
+      padding: 0.2rem 0.7rem;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.85rem 2rem;
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 1rem;
+      box-shadow: 0 2px 12px rgba(10,43,78,0.04);
+    }
+    .logo-wrapper { display: flex; align-items: center; gap: 12px; }
+    .logo-img { height: 46px; width: auto; max-width: 170px; object-fit: contain; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+    .logo-text .brand {
+      font-weight: 800; font-size: 1.25rem; color: var(--navy); letter-spacing: -0.02em;
+    }
+    .logo-text .tagline {
+      font-size: 0.68rem; font-weight: 600; color: #64748b; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+    .nav-links { display: flex; align-items: center; gap: 1.8rem; list-style: none; }
+    .nav-links a {
+      text-decoration: none; font-weight: 500; font-size: 0.95rem;
+      color: var(--text-muted); transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-cta {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--navy); color: #fff; text-decoration: none;
+      padding: 0.55rem 1.2rem; border-radius: 6px;
+      font-weight: 600; font-size: 0.88rem; transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--navy-dark); }
+
+    /* ================= HERO ================= */
+    .hero {
+      background: linear-gradient(135deg, #0a2b4e 0%, #1e3a5f 100%);
+      padding: 6rem 2rem;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: ''; position: absolute; right: -120px; top: -120px;
+      width: 420px; height: 420px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(125,211,252,0.15) 0%, transparent 70%);
+    }
+    .hero-grid {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 3rem; position: relative; z-index: 2;
+    }
+    .hero-content { flex: 1; min-width: 300px; }
+    .hero-content .eyebrow {
+      display: inline-block; font-size: 0.78rem; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase; color: #7dd3fc;
+      margin-bottom: 1.2rem; padding: 0.35rem 0.9rem;
+      border: 1px solid rgba(125,211,252,0.35); border-radius: 40px;
+      background: rgba(125,211,252,0.08);
+    }
+    .hero-content h1 {
+      font-size: 2.9rem; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em;
+    }
+    .hero-content h1 .highlight { color: #7dd3fc; }
+    .hero-content p {
+      font-size: 1.08rem; margin: 1.5rem 0 2rem; color: #cbd5e1; max-width: 560px;
+    }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-cta .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.8rem 1.8rem; border-radius: 6px; text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; transition: 0.2s;
+    }
+    .hero-cta .btn-hero-primary { background: #ffffff; color: var(--navy); }
+    .hero-cta .btn-hero-primary:hover { background: #e2e8f0; }
+    .hero-cta .btn-hero-secondary { border: 1px solid rgba(255,255,255,0.4); color: white; }
+    .hero-cta .btn-hero-secondary:hover { background: rgba(255,255,255,0.1); }
+    .hero-image img {
+      max-width: 100%; border-radius: 12px;
+      box-shadow: 0 30px 60px -20px rgba(0,0,0,0.5);
+      width: 460px; height: auto; object-fit: cover;
+    }
+
+    /* ================= SECTION TITLES ================= */
+    .section-title {
+      text-align: center; font-size: 2.1rem; font-weight: 800;
+      color: var(--navy); letter-spacing: -0.02em; margin-bottom: 1rem;
+    }
+    .section-subtitle {
+      text-align: center; color: var(--text-muted); font-size: 1.02rem;
+      max-width: 680px; margin: 0 auto 3.5rem;
+    }
+
+    /* ================= ABOUT ================= */
+    .about-box {
+      max-width: 1000px; margin: 0 auto; background: var(--bg-light);
+      border-radius: 14px; padding: 2.5rem 3rem;
+      border: 1px solid var(--border); box-shadow: var(--card-shadow);
+    }
+    .about-box p { font-size: 1.02rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+    .about-box .about-highlight { font-weight: 600; color: var(--navy); }
+    .about-box .about-sub-heading {
+      font-weight: 700; font-size: 1.15rem; color: var(--navy);
+      margin-top: 1.5rem; margin-bottom: 0.5rem;
+    }
+    .about-box ul { list-style: none; padding: 0; margin: 1rem 0 1.5rem; }
+    .about-box ul li {
+      padding: 7px 0 7px 26px; position: relative;
+      font-size: 0.98rem; color: var(--text-muted);
+    }
+    .about-box ul li::before {
+      content: "▸"; position: absolute; left: 0; color: var(--navy); font-weight: 700;
+    }
+
+    /* ================= SERVICES ================= */
+    .category-heading {
+      font-size: 1.5rem; font-weight: 800; color: var(--navy);
+      text-align: center; margin: 0 0 0.5rem; letter-spacing: -0.01em;
+    }
+    .category-heading i { margin-right: 10px; color: var(--navy-light); }
+    .category-desc {
+      text-align: center; color: var(--text-muted); font-size: 0.98rem;
+      max-width: 640px; margin: 0 auto 2.5rem;
+    }
+    .sub-heading {
+      font-size: 1.15rem; font-weight: 700; color: var(--navy);
+      margin: 2.5rem 0 1.2rem; padding-left: 0.9rem;
+      border-left: 4px solid var(--navy);
+    }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+    .service-card {
+      background: var(--bg-light); border-radius: 14px; overflow: hidden;
+      transition: all 0.25s ease; box-shadow: var(--card-shadow);
+      border: 1px solid var(--border); display: flex; flex-direction: column;
+    }
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -12px rgba(10,43,78,0.18);
+      border-color: #cbd5e1;
+    }
+    .card-img { width: 100%; height: 170px; object-fit: cover; display: block; }
+    .card-body { padding: 1.4rem 1.4rem 1.5rem; display: flex; flex-direction: column; flex-grow: 1; }
+    .service-card h3 {
+      font-size: 1.12rem; font-weight: 700; color: var(--navy);
+      margin-bottom: 0.5rem; line-height: 1.35;
+    }
+    .service-card p {
+      color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1rem; line-height: 1.5;
+    }
+    .service-card ul { list-style: none; padding: 0; margin: 0 0 1.3rem; flex-grow: 1; }
+    .service-card ul li {
+      padding: 4px 0 4px 18px; position: relative;
+      font-size: 0.88rem; color: var(--text-muted); line-height: 1.45;
+    }
+    .service-card ul li::before {
+      content: "✓"; position: absolute; left: 0;
+      color: var(--accent-green); font-weight: 700; font-size: 0.8rem;
+    }
+    .card-whatsapp-btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 0.55rem 1rem; background: var(--navy); color: white;
+      text-decoration: none; border-radius: 6px; font-weight: 600;
+      font-size: 0.85rem; transition: background 0.2s; width: fit-content;
+    }
+    .card-whatsapp-btn i { font-size: 1rem; }
+    .card-whatsapp-btn:hover { background: var(--navy-dark); }
+
+    /* ================= WHY ================= */
+    .why-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem;
+    }
+    .why-card {
+      background: var(--bg-light); border-radius: 14px; padding: 2rem 1.5rem;
+      text-align: center; border: 1px solid var(--border); transition: 0.25s;
+    }
+    .why-card:hover { border-color: var(--navy-light); box-shadow: var(--card-shadow); }
+    .why-card i { font-size: 2rem; color: var(--navy); margin-bottom: 1rem; }
+    .why-card h3 { color: var(--navy); font-size: 1.05rem; margin-bottom: 0.5rem; }
+    .why-card p { color: var(--text-muted); font-size: 0.9rem; }
+    .special-card { background: #eef2ff; border: 1px solid var(--navy); }
+
+    /* ================= REQUEST ================= */
+    .request-card {
+      max-width: 620px; margin: 0 auto; background: var(--bg-light);
+      border-radius: 14px; padding: 2.5rem; text-align: center;
+      border: 1px solid var(--border); box-shadow: var(--card-shadow);
+    }
+    .request-card h3 { color: var(--navy); font-size: 1.4rem; margin-bottom: 0.6rem; }
+    .request-card p { color: var(--text-muted); margin-bottom: 1.2rem; }
+    .whatsapp-request-btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      padding: 0.8rem 1.8rem; border-radius: 6px; background: var(--accent-green);
+      color: white; font-weight: 600; text-decoration: none; transition: 0.2s;
+    }
+    .whatsapp-request-btn:hover { background: #20b859; }
+
+    /* ================= CONTACT ================= */
+    .contact-box {
+      max-width: 680px; margin: 0 auto; background: var(--bg-light);
+      border-radius: 14px; padding: 2.5rem; text-align: center;
+      border: 1px solid var(--border); box-shadow: var(--card-shadow);
+    }
+    .contact-info {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin: 1.5rem 0;
+    }
+    .contact-item {
+      background: #f1f5f9; padding: 0.6rem 1.2rem; border-radius: 6px;
+      color: var(--navy); font-weight: 500; font-size: 0.9rem;
+    }
+    .btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.6rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+    .btn-primary { background: var(--navy); color: white; }
+    .btn-primary:hover { background: var(--navy-dark); }
+    .btn-secondary { border: 1px solid var(--navy); color: var(--navy); }
+    .btn-secondary:hover { background: #f1f5f9; }
+
+    /* ================= NEW CORPORATE FOOTER ================= */
+    .footer-main {
+      background: #0a1a2f;
+      color: #94a3b8;
+      padding: 4rem 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
+      gap: 2.5rem;
+      padding-bottom: 3rem;
+    }
+    .footer-col h4 {
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 1.2rem;
+      letter-spacing: 0.02em;
+    }
+    .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 1rem; }
+    .footer-brand .logo-img { height: 42px; }
+    .footer-brand .brand {
+      font-weight: 800; font-size: 1.2rem; color: #ffffff; letter-spacing: -0.02em;
+    }
+    .footer-col p { font-size: 0.9rem; line-height: 1.7; margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; padding: 0; }
+    .footer-col ul li { margin-bottom: 0.6rem; }
+    .footer-col ul li a {
+      color: #94a3b8; text-decoration: none; font-size: 0.9rem;
+      transition: color 0.2s; display: inline-flex; align-items: center; gap: 0.4rem;
+    }
+    .footer-col ul li a:hover { color: #7dd3fc; }
+    .footer-col ul li a i { font-size: 0.7rem; color: #7dd3fc; }
+    .footer-contact-item {
+      display: flex; align-items: flex-start; gap: 0.7rem; margin-bottom: 0.9rem; font-size: 0.9rem;
+    }
+    .footer-contact-item i { color: #7dd3fc; margin-top: 0.25rem; width: 16px; }
+    .footer-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(125, 211, 252, 0.1);
+      border: 1px solid rgba(125, 211, 252, 0.25);
+      color: #7dd3fc; padding: 0.35rem 0.8rem; border-radius: 40px;
+      font-weight: 600; font-size: 0.75rem; margin-top: 0.5rem;
+    }
+    .footer-social { display: flex; gap: 0.7rem; margin-top: 1rem; }
+    .footer-social a {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+      display: flex; align-items: center; justify-content: center;
+      color: #cbd5e1; text-decoration: none; font-size: 0.9rem; transition: 0.2s;
+    }
+    .footer-social a:hover { background: #7dd3fc; color: #0a1a2f; border-color: #7dd3fc; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 1.5rem 0;
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 0.8rem; font-size: 0.82rem; color: #64748b;
+    }
+    .footer-bottom a { color: #94a3b8; text-decoration: none; }
+    .footer-bottom a:hover { color: #7dd3fc; }
+
+    /* ================= FLOAT ================= */
+    .whatsapp-float {
+      position: fixed; bottom: 24px; right: 24px; background-color: var(--accent-green);
+      color: white; width: 56px; height: 56px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.8rem; text-decoration: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25); transition: all 0.3s ease; z-index: 1000;
+    }
+    .whatsapp-float:hover { background-color: #20b859; transform: scale(1.08); }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 900px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .topbar .container { justify-content: center; text-align: center; }
+      .navbar { flex-direction: column; }
+      .nav-links { flex-wrap: wrap; justify-content: center; gap: 1rem; }
+      .hero { padding: 4rem 1.5rem; }
+      .hero-grid { flex-direction: column; text-align: center; }
+      .hero-content { text-align: center; }
+      .hero-content h1 { font-size: 2.1rem; }
+      .hero-content p { margin-left: auto; margin-right: auto; }
+      .hero-cta { justify-content: center; }
+      .hero-image img { width: 100%; }
+      .about-box { padding: 1.8rem; }
+      .whatsapp-float { width: 52px; height: 52px; font-size: 1.6rem; bottom: 18px; right: 18px; }
+      .section-title { font-size: 1.7rem; }
+      .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ================= TOPBAR ================= -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <a href="mailto:nstyadigitalsolutions@gmail.com"><i class="far fa-envelope"></i> nstyadigitalsolutions@gmail.com</a>
+      <a href="https://wa.me/918433412626"><i class="fab fa-whatsapp"></i> +91 8433412626</a>
+    </div>
+    <div class="topbar-right">
+      <span class="badge-reg"><i class="fas fa-certificate"></i> Govt. of India MSME (Udyam) Registered</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+  <div class="logo-wrapper">
+    <img src="logo.jpg" alt="Nstya Digital Solutions Logo" class="logo-img" onerror="this.style.display='none'">
+    <div class="logo-text">
+      <span class="brand">Nstya Digital Solutions</span>
+      <span class="tagline">Travel • Business • Digital</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://wa.me/918433412626?text=Hello%2C%20I%20want%20a%20quote." class="nav-cta"><i class="fab fa-whatsapp"></i> Get a Quote</a></li>
+  </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-content">
+      <span class="eyebrow">Govt. Registered • 100% Genuine</span>
+      <h1>Travel, Visa & <span class="highlight">Business Solutions</span> You Can Trust.</h1>
+      <p>From flight tickets and Gulf visas to document attestation, business registration, and digital services — everything under one roof with transparent pricing and fast WhatsApp support.</p>
+      <div class="hero-cta">
+        <a href="https://wa.me/918433412626?text=Hello%2C%20I%20want%20to%20inquire%20about%20your%20services." class="btn btn-hero-primary"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        <a href="#services" class="btn btn-hero-secondary">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=450&fit=crop" alt="Professional team">
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-title">About Nstya Digital Solutions</h2>
+    <p class="section-subtitle">A Govt. of India MSME (Udyam) Registered agency delivering end-to-end travel, legal, and digital solutions with complete transparency.</p>
+    <div class="about-box">
+      <p><span class="about-highlight">Nstya Digital Solutions</span> is a premier multi-service provider bridging the gap between global mobility, business compliance, and digital transformation. We serve individuals, startups, and established institutions with equal dedication.</p>
+
+      <div class="about-sub-heading">Our Core Expertise:</div>
+      <ul>
+        <li><strong>Travel, Visa & Attestation:</strong> Flight tickets, tour packages, Gulf e-visas, Umrah packages, work visa support, and complete document attestation/apostille services.</li>
+        <li><strong>Business Registrations & Legal Licensing:</strong> Hassle-free MSME, GST, Trademark, FSSAI, and other government license registrations.</li>
+        <li><strong>Digital & Web Solutions:</strong> High-quality website development, professional documentation, branding, and customized digital assets.</li>
+      </ul>
+
+      <div class="about-sub-heading">Our Mission:</div>
+      <p>To simplify complex processes — from securing a visa and getting documents attested to launching a registered business and building a digital presence — with transparency, speed, and premium quality.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-subtitle">Three specialized verticals, one trusted partner. Every service is backed by our 100% genuine, trackable process guarantee.</p>
+
+    <!-- ========== 1. TRAVEL, VISA & ATTESTATION ========== -->
+    <div class="category-heading"><i class="fas fa-passport"></i> Our Travel, Visa & Attestation Services</div>
+    <p class="category-desc">Complete travel documentation and global mobility support for India, Gulf, and beyond.</p>
+
+    <h3 class="sub-heading">1. Travel, Tour & Visa Services</h3>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&h=400&fit=crop" class="card-img" alt="Flight Tickets">
+        <div class="card-body">
+          <h3>✈️ Domestic & International Flight Tickets</h3>
+          <p>Best fares for India & Gulf routes with dedicated support.</p>
+          <ul>
+            <li>Domestic & International Air Ticketing</li>
+            <li>Best fares for India & Gulf routes</li>
+            <li>Group & Corporate Bookings</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Flight%20Tickets%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop" class="card-img" alt="Tour Packages">
+        <div class="card-body">
+          <h3>🌴 Holiday Tour Packages</h3>
+          <p>Customized & group tours for domestic and international destinations.</p>
+          <ul>
+            <li>Domestic & International Holiday Packages</li>
+            <li>Customized & Group Tours</li>
+            <li>Honeymoon & Family Specials</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Tour%20Packages%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=600&h=400&fit=crop" class="card-img" alt="Gulf Visit Visa">
+        <div class="card-body">
+          <h3>🛂 Gulf Visit & Tourist e-Visas</h3>
+          <p>Fast & reliable e-visa processing for UAE, Saudi Arabia, Qatar & Oman.</p>
+          <ul>
+            <li>UAE, Saudi Arabia, Qatar, Oman e-Visas</li>
+            <li>Tourist & Visit Visa Processing</li>
+            <li>Fast-track support</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Gulf%20Visit%20%26%20Tourist%20e-Visas" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=600&h=400&fit=crop" class="card-img" alt="Umrah Visa">
+        <div class="card-body">
+          <h3>🕋 Umrah Visa & Complete Packages</h3>
+          <p>All-inclusive Umrah visa processing and travel packages.</p>
+          <ul>
+            <li>Umrah Visa Processing</li>
+            <li>Complete Umrah Packages</li>
+            <li>Ramadan & Special Packages</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Umrah%20Visa%20%26%20Packages" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=600&h=400&fit=crop" class="card-img" alt="Work Visa & Medical">
+        <div class="card-body">
+          <h3>💼 Work Visa Stamping & Medical</h3>
+          <p>Wafid (GAMCA) medical & PCC appointments handled end-to-end.</p>
+          <ul>
+            <li>Work Visa Stamping Assistance</li>
+            <li>Wafid (GAMCA) Medical Appointments</li>
+            <li>PCC Appointments</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Work%20Visa%20%26%20Medical%20Services" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">2. Document Attestation & Apostille</h3>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop" class="card-img" alt="MEA Apostille">
+        <div class="card-body">
+          <h3>🏛️ MEA Apostille & Attestation</h3>
+          <p>Degree, Diploma, Birth & Marriage Certificates — MEA Apostille & Attestation.</p>
+          <ul>
+            <li>Degree & Diploma Attestation</li>
+            <li>Birth & Marriage Certificate Apostille</li>
+            <li>Fast-track processing</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20MEA%20Apostille%20%26%20Attestation" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop" class="card-img" alt="Embassy Attestation">
+        <div class="card-body">
+          <h3>🌍 Gulf Embassy Attestation & Legalization</h3>
+          <p>Kuwait, Saudi Arabia, UAE, Qatar embassy attestation & visa legalization.</p>
+          <ul>
+            <li>Kuwait Embassy Attestation</li>
+            <li>Saudi Arabia, UAE & Qatar Embassy Attestation</li>
+            <li>Visa Legalization Services</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Gulf%20Embassy%20Attestation" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=400&fit=crop" class="card-img" alt="State Verification">
+        <div class="card-body">
+          <h3>✅ State HRD & Home Department Verification</h3>
+          <p>Complete verification support for state and home department documentation.</p>
+          <ul>
+            <li>State HRD Verification</li>
+            <li>Home Department Verification</li>
+            <li>Fast & reliable process</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20State%20HRD%20%26%20Home%20Department%20Verification" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== 2. BUSINESS REGISTRATIONS ========== -->
+    <div class="category-heading" style="margin-top: 4rem;"><i class="fas fa-balance-scale"></i> Business Registrations & Legal Licensing</div>
+    <p class="category-desc">Get your business legally compliant with expert registration and licensing support.</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=400&fit=crop" class="card-img" alt="MSME Registration">
+        <div class="card-body">
+          <h3>🏛️ MSME / Udyam Registration</h3>
+          <p>Official registration for micro, small & medium enterprises with government benefits.</p>
+          <ul>
+            <li>Udyam Registration Certificate</li>
+            <li>Government Subsidy Benefits</li>
+            <li>Fast & Paperless Process</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20MSME%20%2F%20Udyam%20Registration%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop" class="card-img" alt="GST Registration">
+        <div class="card-body">
+          <h3>🧾 GST Registration</h3>
+          <p>Hassle-free GST registration with quick GSTIN allotment.</p>
+          <ul>
+            <li>New GST Registration</li>
+            <li>GSTIN Filing & Compliance</li>
+            <li>Quick Turnaround</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20GST%20Registration%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?w=600&h=400&fit=crop" class="card-img" alt="Trademark">
+        <div class="card-body">
+          <h3>®️ Trademark Registration</h3>
+          <p>Protect your brand identity with end-to-end trademark filing.</p>
+          <ul>
+            <li>Trademark Search & Filing</li>
+            <li>Brand Name Registration</li>
+            <li>End-to-End Legal Assistance</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Trademark%20Registration%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop" class="card-img" alt="FSSAI & Licenses">
+        <div class="card-body">
+          <h3>✅ FSSAI & Other Government Licenses</h3>
+          <p>FSSAI, Shop & Establishment, and other mandatory licenses.</p>
+          <ul>
+            <li>FSSAI Food License</li>
+            <li>Shop & Establishment Registration</li>
+            <li>Other Government Licenses</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20FSSAI%20%26%20Government%20Licenses%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== 3. DIGITAL SERVICES ========== -->
+    <div class="category-heading" style="margin-top: 4rem;"><i class="fas fa-laptop-code"></i> Digital Services</div>
+    <p class="category-desc">Professional digital assets to establish a powerful online presence for your brand.</p>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="Website.jpg" class="card-img" alt="Website">
+        <div class="card-body">
+          <h3>🌐 Website Development</h3>
+          <p>Modern responsive websites for business & personal brands.</p>
+          <ul>
+            <li>Business & Portfolio Websites</li>
+            <li>E-commerce & Booking Sites</li>
+            <li>Custom Web Development</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Website%20Development%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="resume-CV.jpg" class="card-img" alt="Resume CV">
+        <div class="card-body">
+          <h3>📋 Professional Bio-Data & Portfolios</h3>
+          <p>Professional resumes, bio-data & portfolio designs.</p>
+          <ul>
+            <li>Resume & CV Writing</li>
+            <li>Professional Bio-Data Design</li>
+            <li>Online Portfolio Creation</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Resume%20%26%20Portfolio%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="Logo Design.jpeg" class="card-img" alt="Logo Design">
+        <div class="card-body">
+          <h3>🎨 Logo & Brand Identity</h3>
+          <p>Unique, memorable logos and complete branding packages.</p>
+          <ul>
+            <li>Brand Identity & Logo Design</li>
+            <li>Social Media Logo Kits</li>
+            <li>Complete Branding Packages</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Logo%20Design%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="Document Edit.jpg" class="card-img" alt="Document Edit">
+        <div class="card-body">
+          <h3>📄 Corporate Documentation</h3>
+          <p>Professional formatting for PDF, Word, and official documents.</p>
+          <ul>
+            <li>PDF & Word Formatting</li>
+            <li>Official Documentation</li>
+            <li>Report & Presentation Design</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Corporate%20Documentation%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+      <div class="service-card">
+        <img src="latterhade.png" class="card-img" alt="Letterhead">
+        <div class="card-body">
+          <h3>✉️ Letterhead & Stationery</h3>
+          <p>Elegant company letterheads and complete stationery branding.</p>
+          <ul>
+            <li>Professional Letterhead Design</li>
+            <li>Branding & Stationery</li>
+            <li>Print-Ready Files</li>
+          </ul>
+          <a href="https://wa.me/918433412626?text=Inquiry%20for%20Letterhead%20Design%20Service" class="card-whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> Inquire Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+              </section>
+              <!-- ================= WHY ================= -->
+<section id="why">
+  <div class="container">
+    <h2 class="section-title">Why Choose Nstya Digital Solutions?</h2>
+    <p class="section-subtitle">We combine speed, transparency, and premium quality across every service vertical.</p>
+    <div class="why-grid">
+      <div class="why-card"><i class="fas fa-certificate"></i><h3>Govt. Registered</h3><p>Govt. of India MSME (Udyam) Registered Agency.</p></div>
+      <div class="why-card"><i class="fas fa-shield-alt"></i><h3>100% Genuine & Safe</h3><p>Fully trackable and transparent process.</p></div>
+      <div class="why-card"><i class="fas fa-bolt"></i><h3>Fast WhatsApp Support</h3><p>Quick responses and same-day support.</p></div>
+      <div class="why-card special-card"><i class="fas fa-tag"></i><h3>Transparent Pricing</h3><p>No hidden fees — clear, upfront pricing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REQUEST ================= -->
+<section id="request">
+  <div class="container">
+    <h2 class="section-title">Request a Service</h2>
+    <div class="request-card">
+      <h3>📋 Need any help?</h3>
+      <p>Tell us your requirement on WhatsApp. We provide quick WhatsApp support for all inquiries.</p>
+      <a href="https://wa.me/918433412626?text=Hello%2C%20I%20need%20a%20service%3A%20%0A-%20Type%3A%20%0A-%20Details%3A%20%0A-%20Deadline%3A" class="whatsapp-request-btn">💬 Request via WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-box">
+      <div class="contact-info">
+        <div class="contact-item"><i class="fab fa-whatsapp"></i> +91 8433412626</div>
+        <div class="contact-item"><i class="far fa-envelope"></i> nstyadigitalsolutions@gmail.com</div>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i> 📍 Hazur Nagar, Muzaffarnagar, Uttar Pradesh, India</div>
+      </div>
+      <div>
+        <a href="https://wa.me/918433412626" class="btn btn-primary">💬 WhatsApp Now</a>
+        <a href="mailto:nstyadigitalsolutions@gmail.com" class="btn btn-secondary">📧 Send Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NEW CORPORATE FOOTER ================= -->
+<footer class="footer-main">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Company -->
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="logo.jpg" alt="Nstya Logo" class="logo-img" onerror="this.style.display='none'">
+          <span class="brand">Nstya Digital Solutions</span>
+        </div>
+        <p>Your trusted partner for travel, visa, attestation, business registration, and digital services. Delivering transparent, fast, and reliable solutions under one roof.</p>
+        <span class="footer-badge"><i class="fas fa-certificate"></i> Govt. of India MSME (Udyam) Registered</span>
+        <div class="footer-social">
+          <a href="https://wa.me/918433412626" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="mailto:nstyadigitalsolutions@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#"><i class="fas fa-chevron-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+          <li><a href="#why"><i class="fas fa-chevron-right"></i> Why Choose Us</a></li>
+          <li><a href="#request"><i class="fas fa-chevron-right"></i> Request a Service</a></li>
+          <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Travel & Tour Packages</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Visa & Attestation</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Business Registration</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> GST & Trademark</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Website Development</a></li>
+          <li><a href="#services"><i class="fas fa-chevron-right"></i> Logo & Branding</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <div class="footer-contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <span>Hazur Nagar, Muzaffarnagar,<br>Uttar Pradesh, India</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <a href="https://wa.me/918433412626" style="color:#94a3b8;text-decoration:none;">+91 8433412626</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="far fa-envelope"></i>
+          <a href="mailto:nstyadigitalsolutions@gmail.com" style="color:#94a3b8;text-decoration:none;">nstyadigitalsolutions@gmail.com</a>
+        </div>
+        <a href="https://wa.me/918433412626" class="nav-cta" style="margin-top:1rem;"><i class="fab fa-whatsapp"></i> Chat with Us</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 Nstya Digital Solutions. All rights reserved.</span>
+      <span>
+        <a href="#">Privacy Policy</a> &nbsp;|&nbsp;
+        <a href="#">Terms of Service</a> &nbsp;|&nbsp;
+        <a href="#contact">Contact</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918433412626" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+  </html>
